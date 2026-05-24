@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap');
+
+/* If you are using Tailwind v4, you just need this line below: */
+@import "tailwindcss"; 
+
+body {
+  background-color: #050505;
+  color: #ffffff;
+}
