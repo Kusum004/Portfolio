@@ -1,9 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import { motion, useMotionValue, useTransform, useSpring, AnimatePresence } from 'framer-motion';
+import DesignWork from './DesignWork';
 
 const Portfolio = () => {
   // Navigation links
-  const navLinks = ["ABOUT", "EXPERIENCE", "PROJECTS", "CONTACT"];
+  const navLinks = ["ABOUT", "EXPERIENCE", "PROJECTS", "DESIGN", "CONTACT"];
   
   const fadeUp = {
     hidden: { opacity: 0, y: 50 },
@@ -232,6 +233,9 @@ const Portfolio = () => {
               <img src="\360_F_101974188_JmL9UeRv9Vr5Xgy2mLYDy0p1cCKvixes.jpg" alt="SpectraColor" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" />
             </div>
           </motion.div>
+
+        {/* DESIGN WORK (event posters) */}
+        <DesignWork />
 
         {/* FUN MINI PROJECTS */}
       <section className="py-24 px-6 md:px-20">
